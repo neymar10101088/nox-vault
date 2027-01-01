@@ -1,5 +1,11 @@
 # Nox Vault · 黑猫 Nox 的工具库
 
+[MIT · 代码 / Code](LICENSE) · [品牌与素材 / Brand & media](BRAND-RIGHTS.md)
+
+**English quick start** — A local-first library for developer tools, bookmarks and screenshots, searchable from AI assistants via MCP. With Node.js 24.3+, run `npm ci --ignore-scripts && npm run build && npm start` from the repository root.
+
+本仓库提供源码。首次使用请按下方源码步骤启动，安装包和本地数据不在仓库中。
+
 把随手收藏的 GitHub 仓库、工具网站、X 帖子和截图，整理成下一次对话可以找回的本地工具库。看板负责投喂、核实和编译，MCP 服务负责在任务开始时找出合适的工具。**Nox Vault 不运行收藏项目里的脚本。**
 
 [Windows 桌面版](#windows-桌面版) · [源码启动](#启动) · [投喂与去重](#投喂与去重) · [本机 Codex CLI](#本机-codex-cli) · [BYOK](#byok) · [截图演示](#截图演示) · [验真和分流](#验真和分流) · [接入新对话](#接入新对话) · [数据和隐私](#数据和隐私) · [开发和验收](#开发和验收)
@@ -382,3 +388,6 @@ Get-FileHash -Algorithm SHA256 .\releases\NoxVault-1.3.1-Setup-x64.exe
 ## NOX 个人品牌与版权声明
 
 © 2026–2027 NOX 原创出品，归属 NOX 个人品牌系列作品，未经授权禁止冒用名义二次打包或商业分发
+
+
+以上品牌声明仅适用于品牌和相关素材；原创代码可依 [MIT](LICENSE) 用于商业项目。详见[授权范围](BRAND-RIGHTS.md)。
