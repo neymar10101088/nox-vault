@@ -1,0 +1,23 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/shared"
+    },
+    {
+      "path": "packages/core"
+    },
+    {
+      "path": "apps/server"
+    },
+    {
+      "path": "apps/mcp"
+    },
+    {
+      "path": "apps/desktop"
+    },
+    {
+      "path": "apps/web"
+    }
+  ]
+}

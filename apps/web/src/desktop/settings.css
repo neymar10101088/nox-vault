@@ -1,0 +1,199 @@
+.kai-settings {
+  width: 544px;
+}
+.kai-settings .form-stack {
+  gap: 18px;
+}
+.kai-hero {
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  gap: 22px;
+  padding: 13px 18px 12px;
+  border-radius: 17px;
+  background:
+    radial-gradient(ellipse 45% 90% at 15% 92%, #9373e33b, transparent),
+    linear-gradient(120deg, var(--hero-end), var(--hero-start));
+  border: 1px solid var(--hero-border);
+  isolation: isolate;
+}
+.kai-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(circle, var(--art-line) 1px, transparent 1.5px);
+  background-size: 14px 14px;
+  mask-image: linear-gradient(115deg, black, transparent 66%);
+}
+.kai-hero-bot {
+  width: 148px;
+  height: 148px;
+  flex-shrink: 0;
+}
+.kai-hero-copy > span {
+  font-size: 9px;
+  letter-spacing: 1.65px;
+  font-weight: 800;
+  color: var(--accent);
+}
+.kai-hero-copy h3 {
+  font-size: 19px;
+  margin: 1px 0 3px;
+  letter-spacing: -0.5px;
+}
+.kai-hero-copy p {
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--soft);
+}
+.kai-hero-copy button {
+  background: var(--surface);
+  font-size: 12px;
+  padding: 5px 11px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  border: 1px solid var(--hero-border);
+  box-shadow: var(--shadow);
+  border-radius: 16px;
+  margin-top: 10px;
+  font-weight: 680;
+}
+.kai-hero-copy button:hover {
+  box-shadow: var(--lift);
+}
+.kai-controls {
+  margin-top: -8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 13px;
+  border-radius: 12px;
+  background: var(--sunken);
+  font-size: 12px;
+  color: var(--soft);
+}
+.kai-size {
+  display: flex;
+  align-items: center;
+  background: var(--hover);
+  border-radius: 9px;
+  padding: 2px;
+}
+.kai-size button {
+  border-radius: 7px;
+  min-width: 34px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 650;
+}
+.kai-size button[aria-pressed='true'] {
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--accent);
+}
+.reset-bot,
+.kai-key,
+.kai-keys h3,
+.kai-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.reset-bot {
+  margin-right: auto;
+  padding: 4px;
+}
+.reset-bot:hover,
+.key-demo:hover {
+  color: var(--accent);
+}
+.kai-keys {
+  border-top: 1px solid var(--rule);
+  padding-top: 16px;
+  display: grid;
+  gap: 10px;
+}
+.kai-keys h3 {
+  font-size: 14px;
+  font-weight: 700;
+  gap: 8px;
+}
+.kai-key {
+  gap: 9px;
+  font-size: 13px;
+  color: var(--soft);
+}
+.kai-key > span {
+  margin-right: auto;
+}
+.kai-key select {
+  font-family: var(--code);
+  font-size: 11.5px;
+  font-weight: 600;
+  width: 192px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  appearance: auto;
+  background: var(--surface);
+  padding: 6px 7px;
+  color: var(--ink);
+}
+.kai-key .key-demo {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: var(--sunken);
+}
+.kai-status {
+  font-family: var(--code);
+  font-size: 11px;
+  color: var(--muted);
+  gap: 8px;
+}
+.kai-settings .modal-actions small {
+  color: var(--success);
+}
+.kai-board-open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--soft);
+  font-size: 12.5px;
+  font-weight: 650;
+  padding: 0 9px 0 4px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  height: 34px;
+}
+.kai-board-open:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.kai-board-open > span {
+  width: 30px;
+  height: 30px;
+}
+.kai-board-open .nox-art * {
+  animation: none !important;
+}
+@media (max-width: 1130px) {
+  .kai-board-open {
+    font-size: 0;
+    gap: 0;
+    padding: 0;
+    border: none;
+  }
+}
+@media (max-width: 1000px) {
+  .top-actions:has(.kai-board-open) .connection,
+  .top-actions:has(.kai-board-open) .v-line {
+    display: none;
+  }
+}

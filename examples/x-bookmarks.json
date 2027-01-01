@@ -1,0 +1,13 @@
+[
+  {
+    "tweet": {
+      "full_text": "试试这个 Python 包管理工具。https://t.co/example",
+      "entities": { "urls": [
+        { "url": "https://t.co/example", "expanded_url": "https://github.com/astral-sh/uv" }
+      ] }
+    }
+  },
+  { "text": "同一个仓库的 README", "url": "https://github.com/astral-sh/uv/blob/main/README.md?utm_source=bookmarks" },
+  { "text": "可以做网页自动化和截图", "url": "https://playwright.dev/" },
+  { "text": "这条收藏里没有可核对的链接，稍后补充项目地址。" }
+]

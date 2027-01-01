@@ -1,0 +1,735 @@
+/* Nox Vault • a private library with an amethyst and mint palette */
+.wordmark {
+  gap: 9px;
+  letter-spacing: -0.95px;
+  font-size: 23px;
+  font-weight: 800;
+}
+.wordmark strong {
+  color: var(--accent);
+  font-weight: 800;
+}
+.nox-mark {
+  width: 39px;
+  height: 39px;
+  filter: drop-shadow(0 2px 2px #4d207222);
+}
+.nav-shell {
+  height: 73px;
+  gap: clamp(24px, 4.8vw, 77px);
+}
+.topbar {
+  background: color-mix(in srgb, var(--surface) 94%, var(--accent-soft));
+}
+nav a[aria-current]::after {
+  border-radius: 4px;
+  left: 4px;
+  right: 4px;
+}
+nav a[aria-current] {
+  color: var(--accent);
+}
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 8px;
+  font: 700 12px var(--display);
+  border-radius: 9px;
+  color: var(--soft);
+  height: 34px;
+}
+.lang-btn:hover {
+  color: var(--accent);
+  background: var(--hover);
+}
+.connection i {
+  background: #13b58b;
+  box-shadow: 0 0 0 4px #23c7961c;
+}
+html:not([data-surface]) #root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+main.shell {
+  padding-top: 29px;
+  padding-bottom: 22px;
+}
+.vault-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 28px;
+  margin-top: auto;
+  padding-block: 12px 18px;
+  border-top: 1px solid var(--edge);
+  color: var(--soft);
+}
+.vault-footer button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  flex-shrink: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  border-radius: 6px;
+}
+.vault-footer button:hover {
+  color: var(--accent);
+}
+.vault-footer .nox-mark {
+  width: 23px;
+  height: 23px;
+}
+.vault-footer small {
+  font-size: 12px;
+  line-height: 1.75;
+  text-wrap: pretty;
+  color: color-mix(in srgb, var(--muted) 70%, var(--soft));
+}
+.vault-about .kai-hero {
+  padding: 14px 24px;
+  gap: 20px;
+}
+.vault-about img {
+  width: clamp(76px, 21vw, 112px);
+  height: auto;
+}
+.vault-about .kai-hero h3 {
+  font-weight: 800;
+  letter-spacing: -1px;
+  font-size: 25px;
+}
+.vault-about strong {
+  color: var(--accent);
+}
+.vault-about .kai-hero p {
+  color: var(--soft);
+  font-size: 13px;
+}
+.vault-about .kai-hero span {
+  display: inline-block;
+  margin-top: 10px;
+  font: 600 11.5px var(--code);
+  color: var(--accent);
+}
+.vault-about > h3 {
+  margin: 21px 0 6px;
+  font-size: 14px;
+}
+.vault-about .body-copy {
+  text-wrap: pretty;
+}
+.vault-about .body-copy:lang(zh),
+.vault-footer small:lang(zh) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+@media (max-width: 900px) {
+  .vault-footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 4px;
+  }
+  .vault-footer small {
+    text-wrap: balance;
+  }
+}
+@media (max-width: 555px) {
+  .settings .tabs {
+    gap: 8px;
+    justify-content: space-between;
+  }
+  .settings .tabs button svg {
+    display: none;
+  }
+  .vault-about .kai-hero {
+    padding: 14px;
+    gap: 12px;
+  }
+  .vault-about .kai-hero h3 {
+    font-size: 21px;
+  }
+  .vault-about .kai-hero p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 385px) {
+  [lang='en'] .settings .tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  [lang='en'] .settings .tabs button {
+    justify-content: center;
+    padding-block: 5px;
+  }
+}
+.capture {
+  background:
+    radial-gradient(ellipse 27% 173% at 84% 52%, #d9b7fc 0%, #d7b4fd 44%, transparent 88%),
+    radial-gradient(ellipse 33% 160% at 55% 125%, #d4f8f354, transparent 80%),
+    linear-gradient(110deg, #fcfaff 0%, #efe6ff 51%, #dfc6ff 85%, #e0caff);
+  min-height: 221px;
+  padding: 31px 36px;
+  border-radius: 23px;
+  box-shadow:
+    inset 0 1px 1px #ffffff46,
+    0 6px 24px -12px #68419915;
+}
+[data-theme='dark'] .capture {
+  background:
+    radial-gradient(ellipse 26% 164% at 83% 60%, #8457ad 0%, #543577 43%, transparent 89%),
+    radial-gradient(ellipse 30% 146% at 60% 110%, #3867614d, transparent 70%),
+    linear-gradient(105deg, #251e35, #3a2758 67%, #4c2e68);
+}
+.capture::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mask-image: linear-gradient(106deg, transparent 23%, #0008 60%, transparent 94%);
+  background: radial-gradient(circle, #9670cc60 0.9px, transparent 1.1px) 0 0/15px 15px;
+}
+.capture-content {
+  width: 69%;
+}
+.capture h1 {
+  font-size: 27px;
+  line-height: 1.36;
+  font-weight: 780;
+  letter-spacing: -0.95px;
+  gap: 7px;
+}
+.capture h1 svg {
+  width: 23px;
+  color: #a365ed;
+}
+.quick-form {
+  min-height: 60px;
+  border-radius: 15px;
+  box-shadow:
+    0 5px 19px -6px #70359d18,
+    0 1px 2px #4020650d;
+  border-color: color-mix(in srgb, var(--accent) 16%, var(--surface));
+}
+.quick-form .feed {
+  border-radius: 10px;
+}
+.quick-form .link-icon {
+  color: var(--accent);
+}
+.quick-form textarea::placeholder {
+  color: var(--muted);
+}
+.paste-hint,
+.paste-hint kbd {
+  color: var(--muted);
+}
+.paste-hint kbd {
+  background: color-mix(in srgb, var(--surface) 50%, transparent);
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+.nox-scene {
+  position: absolute;
+  right: 0;
+  inset-block: 0;
+  width: min(41%, 555px);
+  pointer-events: none;
+  overflow: hidden;
+}
+.nox-orbit {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: #ffffffa9;
+}
+[data-theme='dark'] .nox-orbit {
+  color: #dfbef966;
+}
+.nox-photo {
+  position: absolute;
+  height: 121%;
+  aspect-ratio: 1;
+  left: 58.5%;
+  bottom: -11%;
+  transform: translateX(-50%);
+}
+.nox-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+.nox-photo .day-cat {
+  mask-image: radial-gradient(ellipse 51% 66% at 50% 65%, #000 83%, transparent 100%);
+}
+.nox-photo .night-cat {
+  display: none;
+}
+[data-theme='dark'] .nox-photo .day-cat {
+  display: none;
+}
+[data-theme='dark'] .nox-photo .night-cat {
+  display: block;
+  margin-top: 15%;
+  width: 105%;
+  height: 105%;
+  margin-left: -2.5%;
+}
+.nox-token {
+  position: absolute;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  color: #8a43de;
+  box-shadow:
+    0 7px 21px -4px #7b4cbe40,
+    inset 0 1px 4px white;
+  background: linear-gradient(132deg, #ffffffed, #ffffff57);
+  border: 1px solid #fffd;
+  transform: rotate(-18deg);
+}
+.nox-token.chain {
+  left: 25.5%;
+  top: 24%;
+}
+.nox-token.snap {
+  left: 85%;
+  top: 62%;
+  width: 38px;
+  height: 38px;
+  transform: rotate(14deg);
+  border-radius: 11px;
+  color: #653bad;
+}
+.nox-note {
+  position: absolute;
+  color: #fffc;
+  top: 17%;
+  right: 17%;
+  transform: rotate(13deg);
+}
+[data-theme='dark'] .nox-token {
+  background: linear-gradient(132deg, #cfabff8c, #673fa49c);
+  color: #fdf5ff;
+  box-shadow: inset 0 0 5px #fffa;
+  border-color: #fffa;
+}
+.board {
+  margin-top: 31px;
+}
+.board-title h2 {
+  font-weight: 730;
+  letter-spacing: -0.6px;
+}
+.count-total {
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding-inline: 9px;
+}
+.lane {
+  border-color: color-mix(in srgb, var(--edge) 56%, transparent);
+  border-radius: 17px;
+}
+.lane .state-symbol {
+  width: 23px;
+  height: 23px;
+  border-radius: 8px;
+  background: color-mix(in srgb, currentColor 9%, var(--surface));
+}
+.lane.verified {
+  background: color-mix(in srgb, var(--lane) 94%, #65e7ce);
+}
+.lane-title {
+  padding-inline: 2px;
+  gap: 7px;
+}
+.lane-title .lane-count {
+  border-width: 0;
+}
+.tool-card {
+  border-radius: 14px;
+  box-shadow:
+    0 3px 9px -4px #26123e10,
+    0 1px 3px #28144604;
+}
+.tool-card:hover {
+  border-color: color-mix(in srgb, var(--edge), var(--accent) 36%);
+  box-shadow: 0 7px 18px -9px #62399e40;
+  transform: translateY(-2px);
+}
+.tool-card:has(.dropdown-items) {
+  transform: none;
+}
+.tool-card .item-desc {
+  color: var(--soft);
+}
+.tag {
+  border-radius: 6px;
+}
+.kai-board-open {
+  border-color: var(--hero-border);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.quick-title .miniature {
+  position: relative;
+  overflow: visible;
+}
+.quick-card:before {
+  background:
+    radial-gradient(ellipse 47% 94% at 5% 2%, #b777f34a, transparent),
+    radial-gradient(ellipse 74% 86% at 95% -20%, #52e6bd2a, transparent),
+    linear-gradient(var(--quick-tint), transparent);
+}
+.kai-hero {
+  background:
+    radial-gradient(ellipse 70% 100% at 5% 100%, #c893ec45, transparent),
+    linear-gradient(105deg, var(--hero-end), var(--hero-start));
+}
+[lang='en'] .tag {
+  max-width: 155px;
+}
+[lang='en'] .item-desc {
+  line-height: 1.56;
+  font-size: 13px;
+  min-height: 3.12em;
+}
+[lang='en'] .card-bottom {
+  gap: 6px;
+}
+[lang='en'] .quick-footer {
+  gap: 12px;
+}
+[lang='en'] .quick-footer kbd {
+  font-size: 9px;
+}
+[lang='en'] .kai-key label {
+  font-size: 12px;
+}
+[lang='en'] .kai-settings .kai-size button {
+  min-width: 41px;
+}
+[lang='en'] .quick-footer .primary {
+  padding: 0 12px;
+}
+@media (max-width: 1199px) {
+  .nav-shell {
+    gap: 36px;
+  }
+  .capture {
+    min-height: 200px;
+    padding: 25px 28px;
+  }
+  .capture h1 {
+    font-size: 25px;
+  }
+  .nox-photo {
+    height: min(120%, 24vw);
+    bottom: -6%;
+    left: 60%;
+  }
+  .nox-token.chain {
+    left: 24%;
+    top: 21%;
+    width: 39px;
+    height: 39px;
+  }
+  .nox-note {
+    right: 13%;
+  }
+  .lane-title {
+    gap: 6px;
+  }
+  .board-grid .lane {
+    padding-inline: 9px;
+  }
+  .board {
+    margin-top: 26px;
+  }
+}
+@media (max-width: 1040px) {
+  .nox-mark {
+    width: 34px;
+    height: 34px;
+  }
+  .wordmark {
+    font-size: 21px;
+  }
+  .nav-shell {
+    gap: 24px;
+  }
+  .nox-photo {
+    height: 114%;
+    bottom: -6%;
+    left: 61%;
+  }
+  .nox-token.chain {
+    left: 20%;
+    top: 14%;
+  }
+  .nox-token.snap,
+  .nox-note {
+    display: none;
+  }
+  [lang='en'] .nav-shell {
+    gap: 19px;
+  }
+  [lang='en'] nav {
+    gap: 15px;
+  }
+  .paste-hint {
+    display: none;
+  }
+}
+@media (max-width: 860px) and (min-width: 721px) {
+  .wordmark {
+    font-size: 19px;
+  }
+  nav a {
+    font-size: 13px;
+  }
+  .nav-shell {
+    gap: 15px;
+  }
+  nav {
+    gap: 12px;
+  }
+  .lang-btn {
+    padding: 6px;
+  }
+  .nox-photo {
+    height: 108%;
+    bottom: -4%;
+  }
+  .nox-token.chain {
+    width: 34px;
+    height: 34px;
+    left: 19%;
+    top: 15%;
+  }
+  .nox-token svg {
+    width: 20px;
+  }
+  .capture {
+    min-height: 180px;
+    padding: 23px 21px;
+  }
+  .capture h1 {
+    font-size: 22px;
+  }
+  .quick-form textarea {
+    font-size: 12px;
+  }
+  [lang='en'] nav a svg {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  main.shell {
+    padding-top: 18px;
+  }
+  .nav-shell {
+    height: auto;
+    gap: 3px 6px;
+  }
+  .nox-mark {
+    width: 32px;
+    height: 32px;
+  }
+  .wordmark {
+    font-size: 20px;
+    gap: 5px;
+  }
+  .lang-btn {
+    padding: 4px;
+  }
+  .capture {
+    min-height: 0;
+    padding: 18px 18px 16px;
+    border-radius: 18px;
+    background: linear-gradient(130deg, #f9f5ff, #d9b6ff);
+  }
+  [data-theme='dark'] .capture {
+    background: linear-gradient(120deg, #291e3c, #5b367a);
+  }
+  .capture-content {
+    width: 100%;
+  }
+  .capture h1 {
+    font-size: 21px;
+    margin-top: 8px;
+  }
+  .nox-scene {
+    width: 194px;
+    right: 3px;
+    height: 130px;
+    top: -10px;
+  }
+  .nox-photo {
+    height: 111px;
+    bottom: 11px;
+    left: 62%;
+  }
+  .nox-token.chain {
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    top: 31%;
+    left: 20%;
+  }
+  .nox-token.chain svg {
+    width: 16px;
+  }
+  .quick-form {
+    margin-top: 23px;
+    min-height: 49px;
+    position: relative;
+    border-radius: 12px;
+  }
+  .quick-form .feed {
+    border-radius: 8px;
+  }
+  .board {
+    margin-top: 24px;
+  }
+  [lang='en'] .top-actions .connection {
+    display: none;
+  }
+  [lang='en'] nav a {
+    font-size: 12.5px;
+  }
+  [lang='en'] nav {
+    gap: 4px;
+  }
+  [lang='en'] .quick-actions {
+    font-size: 12px;
+  }
+}
+@media (max-width: 510px) {
+  .lang-btn svg {
+    display: none;
+  }
+  .lang-btn {
+    min-width: 25px;
+    padding-inline: 1px;
+  }
+  .nav-shell .top-actions {
+    gap: 3px;
+  }
+  .top-actions .v-line {
+    display: none;
+  }
+  .top-actions .connection {
+    display: none;
+  }
+  [lang='en'] .quick-form:not(:focus-within):has(textarea:placeholder-shown)::after {
+    content: 'Link, X post or screenshot…';
+  }
+  [lang='en'] .quick-actions .v-line {
+    margin-inline: 3px;
+  }
+  [lang='en'] .quick-actions {
+    gap: 5px;
+  }
+  .lane-title .state-symbol {
+    width: 20px;
+    height: 20px;
+  }
+}
+@media (max-width: 375px) {
+  .wordmark {
+    font-size: 18px;
+  }
+  .capture h1 {
+    font-size: 18.5px;
+  }
+  .nox-scene {
+    right: -9px;
+  }
+  .capture {
+    padding-inline: 13px;
+  }
+  .nox-token.chain {
+    display: none;
+  }
+  [lang='en'] nav a {
+    font-size: 11.5px;
+    gap: 3px;
+  }
+  [lang='en'] .quick-form:not(:focus-within):has(textarea:placeholder-shown)::after {
+    content: 'Paste a link or image…';
+  }
+}
+
+.vault-connection {
+  border: 1px solid var(--hero-border);
+  border-radius: 16px;
+  padding: 20px 24px;
+  background: linear-gradient(128deg, var(--surface), var(--accent-soft));
+  margin: 0 0 16px;
+}
+.connection-title,
+.codex-flags,
+.codex-flags span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.connection-title {
+  color: var(--accent);
+  font-size: 16px;
+}
+.connection-title button {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 650;
+}
+.connection-title button:hover {
+  text-decoration: underline;
+}
+.vault-connection p {
+  color: var(--soft);
+  font-size: 13px;
+  margin-top: 9px;
+  line-height: 1.7;
+}
+.codex-flags {
+  flex-wrap: wrap;
+  margin: 14px 0 2px;
+  gap: 8px;
+}
+.codex-flags span {
+  gap: 5px;
+  font-size: 12px;
+  color: var(--warn);
+  background: var(--surface);
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--edge);
+}
+.codex-flags .ready {
+  color: var(--success);
+}
+.vault-connection .code-box {
+  margin-top: 12px;
+}
+@media (max-width: 520px) {
+  .vault-connection {
+    padding: 15px;
+  }
+  .connection-title {
+    font-size: 14px;
+  }
+  .codex-flags span {
+    padding: 4px 6px;
+  }
+}
